@@ -1,9 +1,7 @@
-DAS GELD-FINALE – Update mit 850 Fragen
+DAS GELD-FINALE – Update mit 1.000 Schätzfragen
 
-Die App heißt jetzt DAS GELD-FINALE und verwendet ein neues Show-App-Symbol. Die 850 Quizfragen und die Offline-Funktion bleiben erhalten.
+Dieses Paket aktualisiert deine bestehende GitHub-Pages-App.
+Es enthält die bisherigen 850 Fragen plus 150 neue, thematisch gemischte Fragen (Geschichte, Kino, Serien, Sport, Lebensmittel, Länder, Geografie, Reisen, Promis, Alltag, Geld, Technik, Natur, Kultur und mehr).
 
-Auf GitHub diese fünf Dateien im Hauptordner ersetzen: index.html, manifest.webmanifest, sw.js, icon-192.png und icon-512.png. Danach Änderungen speichern/committen.
-
-Auf dem iPhone die App einmal online öffnen. Falls noch der alte Name oder das alte Symbol erscheint, die Web-App vom Home-Bildschirm entfernen, Safari-Seite neu laden und erneut „Zum Home-Bildschirm“ hinzufügen.
-
-Hinweis: Die gedruckten Quizkarten und ihr bisheriges Logo werden durch dieses App-Update nicht verändert.
+Zum Aktualisieren: Alle fünf Dateien im Repository-Hauptverzeichnis ersetzen (index.html, manifest.webmanifest, sw.js, icon-192.png, icon-512.png) und committen.
+Danach die Website in Safari neu laden. Die Druckkarten-Datei wird nicht verändert.
