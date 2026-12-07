@@ -1,23 +1,9 @@
-DAS DUELL UM DAS GELD – GOLD EDITION
-Offline-Web-App für iPhone und andere Geräte
+DAS GELD-FINALE – Update mit 850 Fragen
 
-DATEIEN
-- index.html: App mit allen 450 Fragen
-- manifest.webmanifest: App-Installationsdaten
-- sw.js: Offline-Speicherung (Service Worker)
-- icon-192.png / icon-512.png: App-Symbole
+Die App heißt jetzt DAS GELD-FINALE und verwendet ein neues Show-App-Symbol. Die 850 Quizfragen und die Offline-Funktion bleiben erhalten.
 
-WICHTIG FÜR IPHONE
-Eine iPhone-Web-App mit Offline-Speicherung muss zuerst einmal über HTTPS in Safari geladen werden.
-Danach:
-1. Seite in Safari öffnen.
-2. Warten, bis sie vollständig geladen ist (Service Worker speichert die App).
-3. Teilen-Symbol > „Zum Home-Bildschirm“ > „Als Web-App öffnen“ aktivieren, falls angezeigt > Hinzufügen.
-4. App einmal vom Home-Bildschirm starten, solange Internet vorhanden ist.
-5. Danach Flugmodus testen: Fragen und Bedienung sind lokal gespeichert.
+Auf GitHub diese fünf Dateien im Hauptordner ersetzen: index.html, manifest.webmanifest, sw.js, icon-192.png und icon-512.png. Danach Änderungen speichern/committen.
 
-VORLESEN
-Die App verwendet die eingebaute iPhone-Sprachausgabe (Speech Synthesis). Offline-Vorlesen hängt davon ab, ob eine deutsche Stimme auf dem iPhone lokal verfügbar/heruntergeladen ist. In iOS: Einstellungen > Bedienungshilfen > Gesprochene Inhalte > Stimmen (Menünamen können je nach iOS-Version leicht variieren).
+Auf dem iPhone die App einmal online öffnen. Falls noch der alte Name oder das alte Symbol erscheint, die Web-App vom Home-Bildschirm entfernen, Safari-Seite neu laden und erneut „Zum Home-Bildschirm“ hinzufügen.
 
-WEITERGEBEN
-ZIP-Datei per AirDrop oder Nachricht verschicken. Andere iPhones brauchen zum ersten Installieren ebenfalls eine HTTPS-Adresse, die auf diese Dateien zeigt. Die Dateien können auf kostenlosem statischem Hosting liegen; die App selbst braucht danach keine laufenden Website-Funktionen. Keine 30-Tage-Testseite erforderlich.
+Hinweis: Die gedruckten Quizkarten und ihr bisheriges Logo werden durch dieses App-Update nicht verändert.

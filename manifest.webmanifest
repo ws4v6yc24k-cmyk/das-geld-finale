@@ -1,7 +1,7 @@
 {
-  "name": "Das Duell um das Geld – Gold Edition",
-  "short_name": "Duell um Geld",
-  "description": "450 Quizfragen mit deutschem Sprachmoderator",
+  "name": "DAS GELD-FINALE – Die große Wissensshow",
+  "short_name": "GELD-FINALE",
+  "description": "850 Quizfragen mit deutschem Sprachmoderator",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
@@ -9,15 +9,7 @@
   "background_color": "#0b0b12",
   "theme_color": "#111018",
   "icons": [
-    {
-      "src": "./icon-192.png",
-      "sizes": "192x192",
-      "type": "image/png"
-    },
-    {
-      "src": "./icon-512.png",
-      "sizes": "512x512",
-      "type": "image/png"
-    }
+    {"src": "./icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "./icon-512.png", "sizes": "512x512", "type": "image/png"}
   ]
 }
