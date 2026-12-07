@@ -57,7 +57,7 @@ input{min-width:0;width:100%;background:#100f16;border:1px solid #6b5437;border-
 <main>
 <header><div class="logo">DAS GELD-FINALE</div><div class="sub">DIE GROSSE WISSENSSHOW</div></header>
 <section class="panel">
- <div class="top"><div class="number">KARTE <span id="cardNo">001</span></div><div class="counter"><span id="counter">1</span> / 450</div></div>
+ <div class="top"><div class="number">KARTE <span id="cardNo">001</span></div><div class="counter"><span id="counter">1</span> / 850</div></div>
  <div class="progress"><span id="bar"></span></div>
  <div class="category" id="category">Kategorie</div>
  <h1 class="question" id="question">Frage wird geladen …</h1>
@@ -69,7 +69,7 @@ input{min-width:0;width:100%;background:#100f16;border:1px solid #6b5437;border-
   <button id="playA">★ Lösung auflösen</button>
  </div>
  <div class="answer" id="answer"><div class="label">RICHTIGE ANTWORT</div><div class="value" id="answerValue"></div></div>
- <div class="tools"><input id="numberInput" type="number" min="1" max="450" inputmode="numeric" placeholder="Kartennummer 1–450"><button id="goNumber" class="small">Öffnen</button></div>
+ <div class="tools"><input id="numberInput" type="number" min="1" max="850" inputmode="numeric" placeholder="Kartennummer 1–850"><button id="goNumber" class="small">Öffnen</button></div>
  <div class="nav"><button id="prev">← Zurück</button><button id="next" class="primary">Weiter →</button></div>
  <div class="grid"><button id="random" class="small">⤨ Zufallsfrage</button><button id="testVoice" class="small">♫ Stimme testen</button></div>
  <details class="settings">
@@ -135,7 +135,7 @@ el("playH2").addEventListener("click",()=>say(cards[index].hint2,"Hinweis 2"));
 el("playA").addEventListener("click",()=>{const a=cards[index].answer;el("answer").style.display="block";el("answerValue").textContent=a;say("Die richtige Antwort lautet: "+a,"Auflösung");});
 el("prev").onclick=()=>move(index-1);el("next").onclick=()=>move(index+1);
 el("random").onclick=()=>{let n=Math.floor(Math.random()*cards.length);if(n===index)n=(n+1)%cards.length;move(n);};
-el("goNumber").onclick=()=>{let n=Number(el("numberInput").value);if(Number.isInteger(n)&&n>=1&&n<=450)move(n-1);else el("status").textContent="Bitte eine Kartennummer zwischen 1 und 450 eingeben.";};
+el("goNumber").onclick=()=>{let n=Number(el("numberInput").value);if(Number.isInteger(n)&&n>=1&&n<=850)move(n-1);else el("status").textContent="Bitte eine Kartennummer zwischen 1 und 850 eingeben.";};
 el("numberInput").addEventListener("keydown",e=>{if(e.key==="Enter")el("goNumber").click();});
 el("testVoice").onclick=()=>say("Willkommen beim Duell um das Geld. Viel Erfolg beim Spielen!","Stimmtest");
 el("stop").onclick=()=>{stop();el("status").textContent="Audio gestoppt.";};
