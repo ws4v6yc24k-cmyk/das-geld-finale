@@ -1,4 +1,4 @@
-const CACHE_NAME = 'geld-finale-850-offline-v6';
+const CACHE_NAME = 'geld-finale-v850-final';
 const ASSETS = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(ASSETS)));
