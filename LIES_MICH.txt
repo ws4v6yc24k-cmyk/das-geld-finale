@@ -1,7 +1,10 @@
-DAS GELD-FINALE – Update mit 1.000 Schätzfragen
+DAS GELD-FINALE – Update mit 800 Schätzfragen
 
-Dieses Paket aktualisiert deine bestehende GitHub-Pages-App.
-Es enthält die bisherigen 850 Fragen plus 150 neue, thematisch gemischte Fragen (Geschichte, Kino, Serien, Sport, Lebensmittel, Länder, Geografie, Reisen, Promis, Alltag, Geld, Technik, Natur, Kultur und mehr).
+Dieses Update ersetzt den bisherigen Fragenbestand vollständig durch 800 neu zusammengestellte Schätzfragen mit je zwei Hinweisen und einer Lösung.
 
-Zum Aktualisieren: Alle fünf Dateien im Repository-Hauptverzeichnis ersetzen (index.html, manifest.webmanifest, sw.js, icon-192.png, icon-512.png) und committen.
-Danach die Website in Safari neu laden. Die Druckkarten-Datei wird nicht verändert.
+Themen: Film, Serien, Geografie, Tiere, Essen, Geschichte, Sport, Promis, Musik, Kunst, Kultur, Sehenswürdigkeiten, Alltag, Technik, Wissenschaft, Reisen, Gaming, Natur und mehr.
+
+Installation: Alle fünf Dateien im Hauptverzeichnis deines GitHub-Repositories ersetzen:
+index.html, manifest.webmanifest, sw.js, icon-192.png, icon-512.png.
+Dann Commit changes drücken. Anschließend die Website in Safari neu laden.
+Die Druckkarten-PDF wird nicht geändert. Für Offline-Nutzung die Website nach dem Update einmal online in Safari öffnen.

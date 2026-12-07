@@ -1,7 +1,7 @@
 {
   "name": "DAS GELD-FINALE – Die große Wissensshow",
   "short_name": "GELD-FINALE",
-  "description": "1.000 abwechslungsreiche Schätzfragen mit deutschem Sprachmoderator",
+  "description": "DAS GELD-FINALE – 800 neue Schätzfragen mit Hinweisen, Audio-Moderator und Offline-Funktion.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
