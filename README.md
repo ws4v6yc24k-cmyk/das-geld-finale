@@ -1,2 +1,2 @@
-# duell-um-das-geld
-Das Duell um das Geld – Gold Edition
+# das Geld-Finale 
+das Geld-Finale - Quizshow
